@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "naco:naco_Xmas2026_S2"
+    },
+    "components": {
+      "minecraft:allow_off_hand": true,
+      "minecraft:icon": "nacoXmas2026S2",
+      "minecraft:display_name": {
+        "value": "§6【限定】 §tSecret§f「サンタさん待ち・・・」"
+      }
+    }
+  }
+}

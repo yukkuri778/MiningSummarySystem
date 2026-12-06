@@ -23,11 +23,11 @@ const CONFIG = {
 const SYMBOL_TABLE = [
     {
         id: "secret",
-        weight: 0.5, 
+        weight: 3, 
         display: "§tS§r",
         commands: [
-            "give @s naco:naco_S1 1",
-            "give @s naco:naco_S2 1"
+            "give @s naco:naco_Xmas2026_S1 1",
+            "give @s naco:naco_Xmas2026_S2 1"
         ],
         sound: "random.totem",
         title: "§6§l!!SECRET!!",
@@ -35,7 +35,7 @@ const SYMBOL_TABLE = [
     },
     {
         id: "HR",
-        weight: 3,
+        weight: 0,
         display: "§gHR§r",
         commands: [
             "give @s naco:naco_HR1 1",
@@ -46,27 +46,28 @@ const SYMBOL_TABLE = [
         subtitle: "§gハイパーレアが当たった！"
     },
     {
-        id: "SSR",
-        weight: 0,
-        display: "§bSSR§r",
+        id: "SR",
+        weight: 17,
+        display: "§bSR§r",
         commands: [
-            "give @s diamond 1",
-            "give @s emerald 5",
-            "give @s gold_ingot 10"
+            "give @s naco:naco_Xmas2026_SR1 1",
+            "give @s naco:naco_Xmas2026_SR2 1",
+            "give @s naco:naco_Xmas2026_SR3 1",
+            "give @s naco:naco_Xmas2026_SR4 1"
         ],
         sound: "random.levelup",
-        title: "§bDiamond!",
-        subtitle: "SSRが当たった！"
+        title: "§bSR",
+        subtitle: "SRが当たった！"
     },
     {
         id: "Rare",
-        weight: 26.5,
+        weight: 80,
         display: "§cR§r",
         commands: [
-            "give @s naco:naco_R1 1",
-            "give @s naco:naco_R2 1",
-            "give @s naco:naco_R3 1",
-            "give @s naco:naco_R4 1"
+            "give @s naco:naco_Xmas2026_R1 1",
+            "give @s naco:naco_Xmas2026_R2 1",
+            "give @s naco:naco_Xmas2026_R3 1",
+            "give @s naco:naco_Xmas2026_R4 1"
         ],
         sound: "random.orb",
         title: "§cR",
@@ -74,13 +75,13 @@ const SYMBOL_TABLE = [
     },
     {
         id: "Normal",
-        weight: 70,
+        weight: 0,
         display: "§8N§r",
         commands: [
-            "give @s naco:naco_N1 1",
-            "give @s naco:naco_N2 1",
-            "give @s naco:naco_N3 1",
-            "give @s naco:naco_N4 1"
+            "give @s naco:naco_Xmas2026_R1 1",
+            "give @s naco:naco_Xmas2026_R2 1",
+            "give @s naco:naco_Xmas2026_R3 1",
+            "give @s naco:naco_Xmas2026_R4 1"
         ],
         sound: "random.break",
         title: "§8N",
@@ -254,7 +255,7 @@ export class NacoRoulette {
                 // 全プレイヤーに対して当選時の効果音を再生する（どこにいても聞こえるように個別再生）
                 if (symbol.sound) {
                     for (const p of world.getAllPlayers()) {
-                        p.playSound(symbol.sound,{volume: 0.3});
+                        p.playSound(symbol.sound,{volume: 0.1});
                     }
                 }
             } else {
